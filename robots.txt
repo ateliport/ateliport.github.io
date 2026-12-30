@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://ateliport.github.io/sitemap.xml
